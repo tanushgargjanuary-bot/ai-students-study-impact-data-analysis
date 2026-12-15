@@ -1,3 +1,11 @@
+> **Note:** This analysis uses a synthetic dataset. Findings are illustrative and are not empirical claims about real students.
+
+> **What this is:** An exploratory Python data-analysis notebook and script set examining synthetic student AI-usage records.
+> **Who it's for:** Learners and educators exploring reproducible tabular analysis workflows without collecting real student data.
+> **Status:** Complete exploratory example (synthetic dataset) — 2026-12-15
+
+---
+
 # 🎓 How AI Affects Students: Simple Analysis Report
 
 [![Ready to Use](https://img.shields.io/badge/Ready-To%20Use-success)]()
